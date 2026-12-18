@@ -10,8 +10,8 @@ One source tree builds for all three, and each gets its own package:
 | System | Package | Tested on |
 |---|---|---|
 | **Haiku** R1/beta6 or later, x86_64 | `folio-0.1.5-1-x86_64.hpkg` | R1/beta6 (hrev59866) |
-| **VitruvianOS** 0.6.x, amd64 | `folio_0.1.5-1_amd64.deb` | 0.6.2 |
-| **VitruvianOS** 0.6.x, arm64 | `folio_0.1.5-1_arm64.deb` | not run (built and checked in CI) |
+| **VitruvianOS** 0.6.x, amd64 | `folio_0.1.5-2_amd64.deb` | 0.6.2 |
+| **VitruvianOS** 0.6.x, arm64 | `folio_0.1.5-2_arm64.deb` | not run (built and checked in CI) |
 | **Linux**, x86_64: Ubuntu 24.04, Fedora 39, Debian 13 or newer | `Folio-0.1.5-x86_64.AppImage` | CachyOS (X11); Wayland smoke test in CI |
 | **Linux**, aarch64 (arm64): same distributions | `Folio-0.1.5-aarch64.AppImage` | started under X11 and Wayland on arm64 in CI |
 
@@ -112,11 +112,11 @@ packages it needs. With Hokku installed, `make` builds `./Folio` directly
 works, without the fixes above.
 
 **VitruvianOS**: the quickest way is the package. Download
-`folio_0.1.5-1_amd64.deb` from the
+`folio_0.1.5-2_amd64.deb` from the
 [Releases page](https://github.com/idumych/folio/releases), then:
 
 ```sh
-sudo apt install ./folio_0.1.5-1_amd64.deb     # or _arm64.deb on ARM
+sudo apt install ./folio_0.1.5-2_amd64.deb     # or _arm64.deb on ARM
 ```
 
 This puts Folio in `/system/apps`, adds it to the Deskbar's Applications
